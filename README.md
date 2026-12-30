@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 > **Experimental. We are just trying this.**
 >
 > We test, we write down what we think we saw, and that is the whole product. A number here is not the truth. A chart is not the truth. Any other sentence that sounds sure of itself is not the truth either. Do not count any of it as a claim.
@@ -46,3 +50,12 @@ Mining address (ours): `[address]`.
 ## Earlier rounds (context)
 Private: `STP-KAS/tn10-storm-2026-10-01-reports-public`, `STP-KAS/tn10-storm-2026-09-25-indexer-stall` (api-tn10 indexer stalled 25 Sep 19:55:38Z during our storm, cause unproven).
 Public: `STP-KAS/tn10-storm-2026-09-25`, `STP-KAS/tn10-storm-2026-09-26-verdict` (round 6: about 10.1M txs in about 159 min).
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
